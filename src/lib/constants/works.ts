@@ -18,6 +18,7 @@ import rsummiLocationImage from '$lib/assets/works/rsummi-location.png'
 import rsummiLogsImage from '$lib/assets/works/rsummi-logs.png'
 import rsummiPickupImage from '$lib/assets/works/rsummi-pickup.png'
 import rsummiScanImage from '$lib/assets/works/rsummi-scan.png'
+import spunImage from '$lib/assets/works/spun.png'
 import {
   javaScript,
   nextjs,
@@ -170,7 +171,16 @@ const rsummi: Project = {
   ]
 }
 
+const spun: Project = {
+  img: spunImage,
+  name: 'SPUN',
+  description: 'A global visa technology platform that simplifies visa applications and travel documentation through technology and AI-powered solutions.',
+  techs: [nextjs, typeScript, tailwind],
+  url: 'https://spun.global',
+}
+
 export const works: Project[] = [
+  spun,
   blue,
   rsummi,
   pejuangOsn,
